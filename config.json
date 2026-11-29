@@ -1,0 +1,112 @@
+{
+  "log": {
+    "level": "info"
+  },
+  "inbounds": [
+    {
+      "type": "tuic",
+      "listen": "0.0.0.0",
+      "tag": "in2",
+      "listen_port": 8081,
+      "zero_rtt_handshake": true,
+      "users": [
+        {
+          "name": "feng",
+          "uuid": "97e6ff7f-7240-4e0b-a0cf-de36257bd27e",
+          "password": "fff45678"
+        }
+      ],
+      "congestion_control": "bbr",
+      "heartbeat": "10s",
+      "tls": {
+        "enabled": true,
+        "server_name": "creed.eu.org",
+        "alpn": ["default"],
+        "certificate_path": "/etc/cert/creed.eu.org.crt",
+        "key_path": "/etc/cert/creed.eu.org.key",
+        "ech": {
+           "enabled": false,
+           "pq_signature_schemes_enabled": true,
+           "dynamic_record_sizing_disabled": false,
+           "key": ["-----BEGIN ECH KEYS-----",
+"ACCkCzzINqCMh5jdWDD4rBl6692vfH7Russrq1ZnRJMVaQBX/g0AUwAAIAAg/3PA",
+"yVE/qbJNS0vjz6vVk0Tfb7+N5boQ37A1zjiQ5mQACAABAAEAAQADACBbLS1wcS1z",
+"aWduYXR1cmUtc2NoZW1lcy1lbmFibGVkXQAA",
+"-----END ECH KEYS-----"]
+        }
+      }
+    },
+    {
+      "type": "tuic",
+      "listen": "0.0.0.0",
+      "tag": "in3",
+      "listen_port": 10999,
+      "zero_rtt_handshake": true,
+      "users": [
+        {
+          "name": "feng",
+          "uuid": "97e6ff7f-7240-4e0b-a0cf-de36257bd27e",
+          "password": "fff45678"
+        }
+      ],
+      "congestion_control": "bbr",
+      "heartbeat": "10s",
+      "tls": {
+        "enabled": true,
+        "server_name": "creed.eu.org",
+        "alpn": ["default"],
+        "certificate_path": "/etc/cert/creed.eu.org.crt",
+        "key_path": "/etc/cert/creed.eu.org.key",
+        "ech": {
+           "enabled": false,
+           "pq_signature_schemes_enabled": true,
+           "dynamic_record_sizing_disabled": false,
+           "key": ["-----BEGIN ECH KEYS-----",
+"ACCkCzzINqCMh5jdWDD4rBl6692vfH7Russrq1ZnRJMVaQBX/g0AUwAAIAAg/3PA",
+"yVE/qbJNS0vjz6vVk0Tfb7+N5boQ37A1zjiQ5mQACAABAAEAAQADACBbLS1wcS1z",
+"aWduYXR1cmUtc2NoZW1lcy1lbmFibGVkXQAA",
+"-----END ECH KEYS-----"]
+        }
+      }
+    },
+    {
+      "type": "tuic",
+      "listen": "0.0.0.0",
+      "tag": "in4",
+      "listen_port": 10998,
+      "zero_rtt_handshake": true,
+      "users": [
+        {
+          "name": "feng",
+          "uuid": "97e6ff7f-7240-4e0b-a0cf-de36257bd27e",
+          "password": "fff45678"
+        }
+      ],
+      "congestion_control": "bbr",
+      "heartbeat": "10s",
+      "tls": {
+        "enabled": true,
+        "server_name": "creed.eu.org",
+        "alpn": ["default"],
+        "certificate_path": "/etc/cert/creed.eu.org.crt",
+        "key_path": "/etc/cert/creed.eu.org.key",
+        "ech": {
+           "enabled": false,
+           "pq_signature_schemes_enabled": true,
+           "dynamic_record_sizing_disabled": false,
+           "key": ["-----BEGIN ECH KEYS-----",
+"ACCkCzzINqCMh5jdWDD4rBl6692vfH7Russrq1ZnRJMVaQBX/g0AUwAAIAAg/3PA",
+"yVE/qbJNS0vjz6vVk0Tfb7+N5boQ37A1zjiQ5mQACAABAAEAAQADACBbLS1wcS1z",
+"aWduYXR1cmUtc2NoZW1lcy1lbmFibGVkXQAA",
+"-----END ECH KEYS-----"]
+        }
+      }
+    }
+  ],
+  "outbounds": [
+    {
+      "type": "direct",
+      "tag": "direct-out"
+    }
+  ]
+}
